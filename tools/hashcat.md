@@ -11,6 +11,12 @@ hashcat -m 3200 hash.txt rockyou.txt
 ```bash
 hashcat -m 0 -a 0 hash.txt /usr/share/wordlists/rockyou.txt
 ```
+3. **eric:$2y$10$S9EOSDqF1RzNUvyVj7OtJ.mskgP1spN3g2dneU.D.ABQLhSV2Qvxm:america**
+
+```bash
+hashcat -m 3200 hash.txt rockyou.txt
+```
+
 
 ## önce formatını öğren
 
