@@ -75,7 +75,8 @@ PHP'de **iki alt çizgi (__) ile başlayan**, senin elle çağırmadığın **am
 |  __destruct()         | Obje yok edilirken (script biterken / bellekten silinirken)|
 |  __toString()         | Obje bir **string** gibi kullanılırken (echo, string birleştirme...)|
 
-En kritik gerçek:` unserialize()` objeyi kurarken `__construct`'ı ÇALIŞTIRMAZ ama `__wakeup`'ı çalıştırır, ve obje ölürken `__destruct`'ı çalıştırır. İşte saldırganın kapısı bu ikisi.
+En kritik gerçek:` unserialize()` objeyi kurarken `__construct`'ı ÇALIŞTIRMAZ ama `__wakeup`'ı çalıştırır, 
+Obje ölürken `__destruct`'ı çalıştırır. İşte saldırganın kapısı bu ikisi.
 
 
 
