@@ -21,6 +21,15 @@ SQLMap'e test için doğrudan bir parametre (Örn: `?id=1`) verilmediğinde, hed
 - `--forms`: Hedef sayfada yer alan tüm HTML formlarını otomatik olarak tespit eder. Bu formların arka plana gönderdiği POST isteklerini de tarama sürecine dahil eder.
 - `-g`: Google dork sonuçlarını hedef alır. Belirttiğiniz bir Google arama sorgusunun sonuçlarında çıkan web sitelerini otomatik olarak sırayla SQLMap'e verir.
 
+
+## ignore-redirection
+
+```bash
+sqlmap 'http://www.example.com/' --data 'uid=1&name=test' --ignore-redirects
+```
+
+
+
 ## SQLMap GET/POST
 
 ```bash
