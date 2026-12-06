@@ -13,3 +13,12 @@ pip install git-dumper
 ```bash
 git-dumper http://website.com/.git ~/website
 ```
+
+
+---
+
+```
+pip install -r requirements.txt
+
+
+```
