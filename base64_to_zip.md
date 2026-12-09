@@ -1,3 +1,5 @@
+## eğer zip file içinde plaintext olarak base64 ise bu yöntemle önce zipleriz sonra unzip edilir.
+
 ```bash
 cd ~/cwes/node
 
