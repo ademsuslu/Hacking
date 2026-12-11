@@ -1,3 +1,10 @@
+# udp seri scan
+
+```bash
+nmap -sU -p- --min-rate 10000 10.129.117.161
+```
+
+
 
 # Firewall and IDS/IPS Evasion
 
