@@ -1,6 +1,12 @@
 # Ftp File Transfer Protokol
 
+## python ile ftp sunucusu açma 
 
+```bash
+pip3 install pyftpdlib
+
+python3 -m pyftpdlib -p 21
+```
 
 ## TFTP 
 **Giriş için kullanıcı bilgisine gerek duymaz**
