@@ -1,4 +1,9 @@
+## içeriğini okuma
 
+```bash
+xxd Untitled.jpeg | less
+```
+## tools
 
 ```bash
 binwalk resim.jpg
