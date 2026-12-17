@@ -3,6 +3,14 @@
 ```bash
 wpscan --password-attack xmlrpc -t 20 -U admin -P /usr/share/wordlists/rockyou.txt --url http://blog.inlanefreight.local
 ```
+
+**bazen taramaya izin vermeyebilir yada tarasada sonuc verme**
+```bash
+wpscan --url http://target.com/ --plugins-detection aggressive
+```
+
+
+
 hedef site üzerinde kullanılan pluginleri bulma
 
 ```bash
